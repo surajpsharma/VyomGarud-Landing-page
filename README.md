@@ -8,7 +8,7 @@ The goal of this project is to create a clean, confident, military-grade themed 
 This landing page highlights VyomGarud’s mission, capabilities, and strengths through a structured one-page design.
 It follows a dark, futuristic, defense-inspired UI with subtle animations and high-quality layout responsiveness.
 
-📑 Sections Included (As per PDF Requirements)
+📑 Sections Included 
 
 1. Hero Section
 
@@ -72,12 +72,24 @@ The app will run at:
 http://localhost:3000
 
 📸 Screenshots
+<img width="1920" height="1020" alt="Screenshot 2025-11-14 203511" src="https://github.com/user-attachments/assets/9d7e1717-a2e7-4683-9b94-ad02e43d3830" />
+
+
+<img width="1920" height="1020" alt="Screenshot 2025-11-14 203528" src="https://github.com/user-attachments/assets/730ba7ea-dfb3-48fa-b5d0-4ad982686584" />
+
+
+<img width="1920" height="1020" alt="Screenshot 2025-11-14 203546" src="https://github.com/user-attachments/assets/e3aa56c9-c8d8-4aa5-8ee6-c686ed4541a2" />
+
+
+
+<img width="1920" height="1020" alt="Screenshot 2025-11-14 203601" src="https://github.com/user-attachments/assets/c9606e68-d2a2-48cf-b6bf-55d57992330b" />
+
 
 🌐 Live Demo (Optional)
 
 If deployed via Vercel:
 
-👉 https://your-vyomgarud-demo.vercel.app
+👉 [https://your-vyomgarud-demo.vercel.app](https://vyom-garud-landing-page-db5t6puoh-suraj-sharma-s-projects.vercel.app/)
 
 (Add your actual link)
 
