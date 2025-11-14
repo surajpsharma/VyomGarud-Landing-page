@@ -14,6 +14,8 @@ It follows a dark, futuristic, defense-inspired UI with subtle animations and hi
 
 Company name VyomGarud
 
+<img width="1920" height="1020" alt="Screenshot 2025-11-14 203511" src="https://github.com/user-attachments/assets/9f29552c-1f89-4577-b7cb-bd5135e30db2" />
+
 Tagline
 
 Strong call-to-action
@@ -21,12 +23,17 @@ Strong call-to-action
 Bold hero imagery/graphics
 
 2. About Section
+3. 
+<img width="1920" height="1020" alt="Screenshot 2025-11-14 203528" src="https://github.com/user-attachments/assets/7f24d756-3531-416c-b659-1be1e7ef6056" />
 
 A short summary describing VyomGarud’s mission, vision, and high-precision engineering approach.
 
 3. Capabilities / Products
 
 3–4 cards displaying:
+
+
+<img width="1920" height="1020" alt="Screenshot 2025-11-14 203546" src="https://github.com/user-attachments/assets/efb896c6-dec0-46c8-8735-daf878681742" />
 
 Tactical Surveillance UAVs
 
@@ -45,6 +52,10 @@ Military-grade durability
 AI-powered autonomy
 
 End-to-end secure communication
+
+4 contact 
+
+<img width="1920" height="1020" alt="Screenshot 2025-11-14 203601" src="https://github.com/user-attachments/assets/fc24fbb0-d20b-48cd-89f0-90cb3b4408bd" />
 
 🛠️ Tech Stack
 
